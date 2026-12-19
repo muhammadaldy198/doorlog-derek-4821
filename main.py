@@ -1,6 +1,6 @@
 import os
 
-TEXT = """BlameDerek moves your late arrival onto Derek's badge before your boss checks the door log. Pick a coworker, shift your 9:04 tap to his record, and send him the apology draft with his name already signed.
+TEXT = """BlameDerek moves your late arrival onto Derek's badge before your boss checks the door log. Pick a coworker, shift your 9:04 tap to his record, and send your boss the apology draft already signed by Derek.
 - Badge-time transfer in one tap
 - Door-log receipt with Derek arriving twice
 - HR warning addressed to Derek, not you
